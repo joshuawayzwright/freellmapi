@@ -36,6 +36,11 @@ Your router updates its own model catalog from a signed feed: new free models, q
 
 ---
 
+> **This fork** (MIT, original licence kept) adds [docs/SOLO-SETUP.md](docs/SOLO-SETUP.md):
+> a short guide to using it with Claude Code when you hit your usage limit,
+> what changes on your machine, how to undo it, and what not to send to free providers.
+> Upstream: [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi).
+
 ## Contents
 
 - [Why this exists](#why-this-exists)
